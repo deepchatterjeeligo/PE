@@ -262,7 +262,7 @@ requires-dist = [
     { name = "lightning", specifier = ">=2.5.0" },
     { name = "lightray", specifier = ">=0.2.5" },
     { name = "ligo-skymap", specifier = ">=2.2.2" },
-    { name = "ml4gw", specifier = ">=0.8.5,<0.9" },
+    { name = "ml4gw", git = "https://github.com/ML4GW/ml4gw?rev=ee09547b18e516f8a12a30de71d0aa03441d007f" },
     { name = "numpy", specifier = ">=2.0.0" },
     { name = "pandas", extras = ["hdf5"], specifier = ">=2.3.1" },
     { name = "s3fs", specifier = ">=2024.12.0" },
@@ -3438,8 +3438,8 @@ wheels = [
 
 [[package]]
 name = "ml4gw"
-version = "0.8.5"
-source = { registry = "https://pypi.org/simple" }
+version = "0.8.5.post65+git.ee09547b"
+source = { git = "https://github.com/ML4GW/ml4gw?rev=ee09547b18e516f8a12a30de71d0aa03441d007f#ee09547b18e516f8a12a30de71d0aa03441d007f" }
 dependencies = [
     { name = "h5py" },
     { name = "jaxtyping" },
@@ -3449,10 +3449,6 @@ dependencies = [
     { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "torch" },
     { name = "torchaudio" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/6b/02/24ede65299f76f3fc2e495c4c680385870bd6590aa94a724f11569581dde/ml4gw-0.8.5.tar.gz", hash = "sha256:31d53fa6fbfeca0fbec2cbc5ca0906a462d6598e20c9543cffb87053a0491130", size = 131470, upload-time = "2026-10-05T19:46:33.424Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/71/7c/981d79cfeba845b3bac6d7fa16c964756ceb64690c85d0ee2f06861b99d9/ml4gw-0.8.5-py3-none-any.whl", hash = "sha256:ee8ceb04f4428e7240637fb3a6421cc8f1b78f576801c5e7b95aa97f0eaaf117", size = 143599, upload-time = "2026-10-05T19:46:31.923Z" },
 ]
 
 [[package]]
