@@ -262,7 +262,7 @@ requires-dist = [
     { name = "lightning", specifier = ">=2.5.0" },
     { name = "lightray", specifier = ">=0.2.5" },
     { name = "ligo-skymap", specifier = ">=2.2.2" },
-    { name = "ml4gw", git = "https://github.com/ML4GW/ml4gw?rev=ee09547b18e516f8a12a30de71d0aa03441d007f" },
+    { name = "ml4gw", git = "https://github.com/ML4GW/ml4gw?rev=9f10f9ec33b5ec9f1ef127377a74160f6c11475d" },
     { name = "numpy", specifier = ">=2.0.0" },
     { name = "pandas", extras = ["hdf5"], specifier = ">=2.3.1" },
     { name = "s3fs", specifier = ">=2024.12.0" },
@@ -3438,10 +3438,9 @@ wheels = [
 
 [[package]]
 name = "ml4gw"
-version = "0.8.5.post65+git.ee09547b"
-source = { git = "https://github.com/ML4GW/ml4gw?rev=ee09547b18e516f8a12a30de71d0aa03441d007f#ee09547b18e516f8a12a30de71d0aa03441d007f" }
+version = "0.8.1.post21+git.9f10f9ec"
+source = { git = "https://github.com/ML4GW/ml4gw?rev=9f10f9ec33b5ec9f1ef127377a74160f6c11475d#9f10f9ec33b5ec9f1ef127377a74160f6c11475d" }
 dependencies = [
-    { name = "h5py" },
     { name = "jaxtyping" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
