@@ -10,7 +10,7 @@ requires-python = ">=3.11,<3.15"
 dependencies = [
     "lightray>=0.2.5",
     "numpy>=2.0.0",
-    "ml4gw @ git+https://github.com/ML4GW/ml4gw@9f10f9ec33b5ec9f1ef127377a74160f6c11475d",
+    "ml4gw>=0.9.0,<0.10",
     "lightning>=2.5.0",
     "h5py>=3.10.0,<4",
     "bilby>=2.2.3,<3",

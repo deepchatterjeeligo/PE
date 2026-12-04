@@ -262,7 +262,7 @@ requires-dist = [
     { name = "lightning", specifier = ">=2.5.0" },
     { name = "lightray", specifier = ">=0.2.5" },
     { name = "ligo-skymap", specifier = ">=2.2.2" },
-    { name = "ml4gw", git = "https://github.com/ML4GW/ml4gw?rev=9f10f9ec33b5ec9f1ef127377a74160f6c11475d" },
+    { name = "ml4gw", specifier = ">=0.9.0,<0.10" },
     { name = "numpy", specifier = ">=2.0.0" },
     { name = "pandas", extras = ["hdf5"], specifier = ">=2.3.1" },
     { name = "s3fs", specifier = ">=2024.12.0" },
@@ -3438,9 +3438,10 @@ wheels = [
 
 [[package]]
 name = "ml4gw"
-version = "0.8.1.post21+git.9f10f9ec"
-source = { git = "https://github.com/ML4GW/ml4gw?rev=9f10f9ec33b5ec9f1ef127377a74160f6c11475d#9f10f9ec33b5ec9f1ef127377a74160f6c11475d" }
+version = "0.9.0"
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "h5py" },
     { name = "jaxtyping" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
@@ -3448,6 +3449,10 @@ dependencies = [
     { name = "scipy", version = "1.18.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "torch" },
     { name = "torchaudio" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/5b/e8/06e1feab03266ec5118b1a10acd4ef7f304fbc707e60f009938b8595ad4f/ml4gw-0.9.0.tar.gz", hash = "sha256:28b099174b117f635ced0b186b4a17c10569875b6794b55284b3af557f5c78e5", size = 139472, upload-time = "2026-12-04T15:21:01.793Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a6/f6/fdd38f7c6c541488766596bccaa7b38b19738716d47854e74d7cee5053f3/ml4gw-0.9.0-py3-none-any.whl", hash = "sha256:c226d6b09ba58cecefdf19f599c72ac39aa92309319e29801c3ff86e9d14ba6c", size = 152982, upload-time = "2026-12-04T15:21:00.635Z" },
 ]
 
 [[package]]
